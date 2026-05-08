@@ -69,7 +69,7 @@ uv python install 3.14
 ### 2. Clone And Configure
 
 ```bash
-git clone https://github.com/Alishahryar1/free-claude-code.git
+git clone https://github.com/nirmal-coder6/free-claude.git
 cd free-claude-code
 cp .env.example .env
 ```
@@ -93,12 +93,12 @@ uv run uvicorn server:app --host 0.0.0.0 --port 8082
 Package install alternative:
 
 ```bash
-uv tool install git+https://github.com/Alishahryar1/free-claude-code.git
+uv tool install git+https://github.com/nirmal-coder6/free-claude.git
 fcc-init
 free-claude-code
 ```
 
-`fcc-init` creates `~/.config/free-claude-code/.env` from the bundled template.
+`fcc-init` creates `~/.config/free-claude/.env` from the bundled template.
 
 ### 4. Run Claude Code
 
@@ -499,7 +499,7 @@ Important pieces:
 ### Project Structure
 
 ```text
-free-claude-code/
+free-claude/
 ├── server.py              # ASGI entry point
 ├── api/                   # FastAPI routes, service layer, routing, optimizations
 ├── core/                  # Shared Anthropic protocol helpers and SSE utilities
